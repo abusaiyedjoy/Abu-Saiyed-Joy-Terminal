@@ -1,0 +1,28 @@
+{
+  "name": "abusaiyedjoy",
+  "version": "1.0.2",
+  "description": "Terminal Portfolio of Abu Saiyed Joy",
+  "type": "module",
+  "bin": {
+    "abusaiyedjoy": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "portfolio",
+    "developer",
+    "terminal",
+    "cli"
+  ],
+  "author": "Abu Saiyed Joy",
+  "license": "MIT",
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.1.2",
+    "cli-table3": "^0.6.5",
+    "figlet": "^1.11.0",
+    "gradient-string": "^3.0.0"
+  }
+}
